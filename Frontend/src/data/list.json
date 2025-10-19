@@ -1,0 +1,37 @@
+[
+     { 
+        "id": 1,
+         "name":"Web development",
+          "title":"Full stack, MERN, MEAN, Wordpress Website Development", 
+          "category":"tech",
+          "price":"$202",
+           "image":"/images/web.jpg" },
+           
+
+     { 
+        "id": 2,
+      "name":"App development", 
+      "title":"Flutter, React Native, Native Apps",
+       "category":"tech",
+        "price":"$202",
+        "image":"/images/app.jpg" 
+    }, 
+     { "id": 3,
+      "name":"Digital Marketing",
+       "title":"SEO, Google ads, Facebook ads, Marketing startegies",
+        "category":"tech",
+         "price":"$202",
+         "image":"/images/digital.jpg"
+         }, 
+         
+     { "id": 4,
+      "name":"Web development",
+       "title":"Full stack, MERN, MEAN, Wordpress Website Development",
+        "category":"tech",
+         "price":"$202",
+           
+         "image":"/images/web.jpg"
+         }
+    
+    
+]
